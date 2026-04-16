@@ -1,0 +1,147 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .jumbotron {
+            text-align: center;
+            margin-bottom: 0;
+            padding-top: 20px;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: auto; 
+            max-height: 650px;
+            object-fit: cover;
+        }
+
+        .carousel-item {
+            transition: opacity 0.5s ease-in-out;
+        }
+
+            .carousel-item.active {
+                opacity: 1;
+            }
+
+            .carousel-item:not(.active) {
+                opacity: 0;
+            }
+
+        .jumbotron-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            color: #fff;
+        }
+
+            .jumbotron-content h1 {
+                font-size: 3rem;
+                font-weight: bold;
+                margin-bottom: 20px;
+            }
+
+            .jumbotron-content p {
+                font-size: 1.25rem;
+                margin-bottom: 30px;
+            }
+
+            .jumbotron-content a {
+                color: #ff0000;
+                font-size: 1.2rem;
+                text-decoration: none;
+                transition: color 0.5s;
+            }
+
+                .jumbotron-content a:hover {
+                    color: #000;
+                }
+
+        .cta-button {
+            background-color: #ff0000;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.5s;
+        }
+
+            .cta-button:hover {
+                background-color: #cc0000;
+            }
+
+        .info-section {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+            .info-section h2 {
+                font-size: 2.5rem;
+                margin-bottom: 10px;
+            }
+
+            .info-section p {
+                font-size: 1.25rem;
+                margin-bottom: 10px;
+                text-align: justify; /* Justificar el texto */
+            }
+    </style>
+</head>
+<body>
+
+    <div class="jumbotron">
+        <h1 class="display-2">Cloud Computing</h1>
+    </div>
+
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://dc722jrlp2zu8.cloudfront.net/media/uploads/2021/03/22/1.png" class="d-block w-100" alt="Cloud Computing 1">
+            </div>
+            <div class="carousel-item">
+                <img src="https://www.algotive.ai/hs-fs/hubfs/00%20Blog/09%20cloud%20Computer/aplicaciones.png?width=3046&name=aplicaciones.png" class="d-block w-100" alt="Cloud Computing 2">
+            </div>
+            <div class="carousel-item">
+                <img src="https://www.akamai.com/site/es/images/article/2023/what-is-the-cloud.png" class="d-block w-100" alt="Cloud Computing 3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="info-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2>¿Qué es?</h2>
+                    <p>Cloud computing es la disponibilidad bajo demanda de recursos de computación como servicios a través de Internet. Esta tecnología evita que las empresas tengan que encargarse de aprovisionar, configurar o gestionar los recursos y permite que paguen únicamente por los que usen.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
